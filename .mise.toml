@@ -1,6 +1,6 @@
 [tools]
 rust = { version = "1.100.1", components = "llvm-tools-preview" }
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 actionlint = "1.7.12"
 "cargo:cargo-llvm-cov" = "0.9.3"
 
