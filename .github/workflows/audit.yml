@@ -29,7 +29,7 @@ jobs:
     - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
       env:
         GITHUB_TOKEN: ${{ github.token }}
-    - uses: taiki-e/install-action@b4a0145386adfac90a0e85917a881f5755a52721 # v2.90.15
+    - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
       with:
         tool: cargo-audit
     - name: cargo audit
